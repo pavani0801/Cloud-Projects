@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  news-fetcher:
+    build: .
+    container_name: news-api-fetcher
+    environment:
+      - NEWSAPI_KEY=${NEWSAPI_KEY}
+    volumes:
+      # Mount data directory to persist database and output files
+      - ./data:/app/data
+      # Mount input file for easy modification
+      - ./input.txt:/app/input.txt
+    working_dir: /app
+    # Run once and exit (not a long-running service)
+    restart: "no"
+    # Optional: add health check
+    healthcheck:
+      test: ["CMD", "test", "-f", "/app/data/news.db"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

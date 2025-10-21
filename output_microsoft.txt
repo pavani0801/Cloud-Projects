@@ -1,0 +1,32 @@
+=== Article 1 ===
+Title: Microsoft Photos will soon auto-categorize your pictures
+Author: The Verge
+Description: Microsoft is testing a way that will make it easier to sift through all the clutter in your photo library. An update coming to all Windows 11 Insiders on Copilot Plus PCs introduces a new AI-powered feature on the Photos app that will place images of receipts…
+URL: https://www.theverge.com/news/786837/microsoft-photos-ai-auto-categorize-test
+Source: api
+Published: 2025-09-26T21:45:14Z
+
+=== Article 2 ===
+Title: Trump’s new target: Microsoft head of global affairs Lisa Monaco
+Author: The Verge
+Description: After successfully manipulating Intel CEO Lip-Bu Tan and eventually failing to cancel Jimmy Kimmel, President Donald Trump has named his next target for retribution: Microsoft head of global affairs Lisa Monaco. He’s calling for her to be fired. On Truth Soci…
+URL: https://www.theverge.com/news/786885/trump-calls-for-firing-microsoft-lisa-monaco
+Source: api
+Published: 2025-09-26T22:40:46Z
+
+=== Article 3 ===
+Title: We Finally Know How Much the Xbox Handheld Will Cost
+Author: Gizmodo.com
+Description: If you were planning to get an Asus ROG Xbox Ally and Ally X, get it before Microsoft hikes the price even more.
+URL: https://gizmodo.com/asus-rog-xbox-ally-x-price-2000663808
+Source: api
+Published: 2025-09-26T00:39:12Z
+
+=== Article 4 ===
+Title: Trump’s new target: Microsoft head of global affairs Lisa Monaco
+Author: 
+Description: After successfully manipulating Intel CEO Lip-Bu Tan and eventually failing to cancel Jimmy Kimmel, President Donald Trump has named his next target for retribution: Microsoft head of global affairs Lisa Monaco. He’s calling for her to be fired. On Truth Soci…
+URL: https://www.theverge.com/news/786885/trump-calls-for-firing-microsoft-lisa-monaco
+Source: database
+Published: 2025-09-26T22:40:46Z
+

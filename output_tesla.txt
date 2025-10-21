@@ -1,0 +1,88 @@
+=== Article 1 ===
+Title: Newly released Epstein documents include mention of Elon Musk, Bill Gates, Peter Thiel, and Steve Bannon
+Author: 
+Description: "Reminder: Elon Musk to island Dec. 6 (is this still happening?)" one scheduling note reads. The Tesla executive previously said he declined invites.
+URL: https://www.businessinsider.com/epstein-documents-elon-musk-bill-gates-peter-thiel-schedule-2025-9
+Source: database
+Published: 2025-09-26T19:54:02Z
+
+=== Article 2 ===
+Title: Humanoid robots are Meta’s next ‘AR-size bet’
+Author: 
+Description: This is Sources by Alex Heath, a newsletter about AI and the tech industry, syndicated just for The Verge subscribers once a week. Building humanoid robots is Meta's next "AR size bet," a top executive told me recently. That suggests the company plans to spen…
+URL: https://www.theverge.com/column/786759/humanoid-robots-meta
+Source: database
+Published: 2025-09-26T19:12:59Z
+
+=== Article 3 ===
+Title: Deutsche Autoindustrie: "Viele Firmen stehen gerade am Kipppunkt"
+Author: 
+Description: Wenn Autobauer oder Zulieferer pleitegehen, hilft Insolvenzverwalter Martin Mucha. Er weiß, warum schwäbische Betriebe von Tesla geschluckt werden – und was helfen würde.
+URL: https://www.zeit.de/mobilitaet/2025-09/deutsche-autoindustrie-insolvenz-autozulieferer-krise-gxe
+Source: database
+Published: 2025-09-26T09:24:50Z
+
+=== Article 4 ===
+Title: 2025 está siendo un alivio para la venta de coches eléctricos en Europa. Para todos, menos para Tesla
+Author: 
+Description: A pesar de que el parque de vehículos eléctricos en Europa dista muchísimo aún de lo que la Unión Europea tiene previsto para los próximos años, lo cierto es que el mercado europeo de vehículos eléctricos vive su mejor etapa hasta la fecha. Y es que su crecim…
+URL: https://www.xataka.com/movilidad/2025-esta-siendo-alivio-para-venta-coches-electricos-europa-para-todos-para-tesla
+Source: database
+Published: 2025-09-26T04:01:57Z
+
+=== Article 5 ===
+Title: New report reveals incredible milestone set by automaker challenging Tesla: 'It's paying off'
+Author: Yahoo Entertainment
+Description: "Super clear about what they are doing."
+URL: https://autos.yahoo.com/ev-and-future-tech/articles/report-reveals-incredible-milestone-set-164500741.html
+Source: api
+Published: 2025-09-26T16:45:00Z
+
+=== Article 6 ===
+Title: Newly released Epstein documents include mention of Elon Musk, Bill Gates, Peter Thiel, and Steve Bannon
+Author: 
+Description: "Reminder: Elon Musk to island Dec. 6 (is this still happening?)" one scheduling note reads. The Tesla executive previously said he declined invites.
+URL: https://www.businessinsider.com/epstein-documents-elon-musk-bill-gates-peter-thiel-schedule-2025-9
+Source: database
+Published: 2025-09-26T19:54:02Z
+
+=== Article 7 ===
+Title: Humanoid robots are Meta’s next ‘AR-size bet’
+Author: 
+Description: This is Sources by Alex Heath, a newsletter about AI and the tech industry, syndicated just for The Verge subscribers once a week. Building humanoid robots is Meta's next "AR size bet," a top executive told me recently. That suggests the company plans to spen…
+URL: https://www.theverge.com/column/786759/humanoid-robots-meta
+Source: database
+Published: 2025-09-26T19:12:59Z
+
+=== Article 8 ===
+Title: New report reveals incredible milestone set by automaker challenging Tesla: 'It's paying off'
+Author: 
+Description: "Super clear about what they are doing."
+URL: https://autos.yahoo.com/ev-and-future-tech/articles/report-reveals-incredible-milestone-set-164500741.html
+Source: database
+Published: 2025-09-26T16:45:00Z
+
+=== Article 9 ===
+Title: Deutsche Autoindustrie: "Viele Firmen stehen gerade am Kipppunkt"
+Author: 
+Description: Wenn Autobauer oder Zulieferer pleitegehen, hilft Insolvenzverwalter Martin Mucha. Er weiß, warum schwäbische Betriebe von Tesla geschluckt werden – und was helfen würde.
+URL: https://www.zeit.de/mobilitaet/2025-09/deutsche-autoindustrie-insolvenz-autozulieferer-krise-gxe
+Source: database
+Published: 2025-09-26T09:24:50Z
+
+=== Article 10 ===
+Title: 2025 está siendo un alivio para la venta de coches eléctricos en Europa. Para todos, menos para Tesla
+Author: 
+Description: A pesar de que el parque de vehículos eléctricos en Europa dista muchísimo aún de lo que la Unión Europea tiene previsto para los próximos años, lo cierto es que el mercado europeo de vehículos eléctricos vive su mejor etapa hasta la fecha. Y es que su crecim…
+URL: https://www.xataka.com/movilidad/2025-esta-siendo-alivio-para-venta-coches-electricos-europa-para-todos-para-tesla
+Source: database
+Published: 2025-09-26T04:01:57Z
+
+=== Article 11 ===
+Title: 145 km d’autonomie en plus : la promesse de Panasonic pour le Model Y
+Author: Journal du geek
+Description: Panasonic a dévoilé une nouvelle génération de cellules capables d’augmenter de 25 % la capacité des batteries d’ici 2027. De quoi offrir près de 145 km supplémentaires au Model Y, le SUV électrique le plus populaire de Tesla.
+URL: https://www.journaldugeek.com/2025/09/27/145-km-dautonomie-en-plus-la-promesse-de-panasonic-pour-le-model-y/
+Source: api
+Published: 2025-09-27T12:02:11Z
+
